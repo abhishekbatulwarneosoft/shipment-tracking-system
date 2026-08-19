@@ -1,0 +1,22 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: shipment-tracking-system
+
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/shipment_tracking_db
+
+
+jwt:
+  secret: shipmentTrackingSecretKeyForDevelopmentOnly123456789
+  expiration: 3600000
+
+logging:
+  level:
+    root: INFO
+    com.company.shipment: DEBUG
+
+
